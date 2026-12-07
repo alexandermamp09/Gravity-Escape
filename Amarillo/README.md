@@ -2,10 +2,7 @@ Esta carpeta es nombrada como **"Amarillo"** para poder agrupar todas las demás
 
 El código **"Amarillo"** engloba toda la parte del desarrollo que se encarga de:
 
-**Programación Principal y Física Orbital*
-**Programación de Cartas y Minijuegos*
-**Diseño de Niveles y Progresión*
-
+**Programación Principal y Física Orbital, Programación de Cartas y Minijuegos, Diseño de Niveles y Progresión*
 
 - [ ] Programar el inicio/presentación del juego.
 - [ ] Programar la mecánica de instrucciones y puntajes.
